@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>烟花秀 · Fireworks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- 顶部 Header -->
+  <header class="header">
+    <div class="header-bg"></div>
+    <div class="header-content">
+      <div class="header-title">
+        <span class="spark">✨</span>
+        烟花秀
+        <span class="spark">✨</span>
+      </div>
+      <p class="header-sub">点击图片，欣赏璀璨烟花</p>
+    </div>
+    <!-- 粒子效果 -->
+    <div class="particles" id="particles"></div>
+  </header>
+
+  <!-- 分类筛选 -->
+  <div class="filter-bar">
+    <button class="filter-btn active" data-tag="all">全部</button>
+    <button class="filter-btn" data-tag="classic">经典</button>
+    <button class="filter-btn" data-tag="festival">节庆</button>
+    <button class="filter-btn" data-tag="romantic">浪漫</button>
+    <button class="filter-btn" data-tag="colorful">绚丽</button>
+  </div>
+
+  <!-- 烟花网格 -->
+  <main class="grid-container" id="gridContainer">
+    <!-- 由 JS 动态渲染 -->
+  </main>
+
+  <!-- 视频弹窗 -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">&#10005;</button>
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle">烟花名称</h2>
+        <span class="modal-tag" id="modalTag"></span>
+      </div>
+      <div class="video-wrapper">
+        <video
+          id="fireworksVideo"
+          controls
+          playsinline
+          webkit-playsinline
+          preload="none"
+          poster=""
+        >
+          您的浏览器不支持视频播放
+        </video>
+        <div class="video-loading" id="videoLoading">
+          <div class="loading-spinner"></div>
+          <p>视频加载中…</p>
+        </div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+    </div>
+  </div>
+
+  <!-- 回到顶部 -->
+  <button class="back-top" id="backTop">↑</button>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
